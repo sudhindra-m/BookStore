@@ -1,0 +1,31 @@
+*{
+    padding:0px;
+    margin:10px;
+}
+.main img{
+    height:250px;
+    width:210px;
+    margin: auto;
+}
+body{
+    background-color: black;
+}
+.main{
+    text-align: center;
+    color:white;
+}
+.desc{
+    text-align: left;
+    color:white;
+    
+}
+button{
+    padding:10px;
+    border-radius: 10px;
+    background-color: yellow;
+    margin:auto;
+}
+.clck{
+    padding:20px;
+    text-align: center;
+}
